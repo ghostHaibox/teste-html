@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+
+        <nav class="navbar">
+    <ul>
+        <!-- Museu -->
+        <li class="dropdown">
+            <button class="dropbtn">Museus</button>
+            <ul class="dropdown-menu">
+                <li><a href="MuseuHistorico.html">Museu Histórico</a></li>
+                <li><a href="#">Museu Folclórico</a></li>
+                <li><a href="#">Museu do Sol</a></li>
+                <li><a href="#">Primeira Casa</a></li>
+            </ul>
+        </li>
+
+        <!-- Praças -->
+        <li class="dropdown">
+            <button class="dropbtn">Praças</button>
+            <ul class="dropdown-menu">
+                <li><a href="#">Praça Carlo Sampaio</a></li>
+                <li><a href="#">Parque Maria Chica</a></li>
+                <li><a href="#">Praça 9 de Julho</a></li>
+            </ul>
+        </li>
+
+        <!-- Igrejas -->
+               <li class="dropdown">
+            <button class="dropbtn">Igrejas</button>
+            <ul class="dropdown-menu">
+                <li><a href="#">Igreja Matriz Sao fracisco de assis</a></li>
+                <li><a href="#">Parque Maria Chica</a></li>
+                <li><a href="#">Praça 9 de Julho</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+
+    <h1>Bem-vindo ao PlisTour</h1>
+    <h2 class="subtitulo">Descubra os principais pontos turísticos de Penápolis com fotos e histórias que encantam.</h2>
+
+    <video autoplay muted loop id="bg-video">
+        <source src="video/prefeitura.mp4" type="video/mp4">
+        seu navegador nao suporta video
+    </video>
+
+
+
+<script>
+    // Nao sei o krl eu fiz aqui mais ta funcionando nao mexe//
+const dropdowns = document.querySelectorAll('.dropdown');
+
+dropdowns.forEach(dropdown => {
+    const btn = dropdown.querySelector('.dropbtn');
+    const menu = dropdown.querySelector('.dropdown-menu');
+
+    btn.addEventListener('click', () => {
+        // Fechar todos os outros menus
+        document.querySelectorAll('.dropdown-menu').forEach(m => {
+            if(m !== menu) m.style.display = 'none';
+        });
+
+        // Alternar exibição do menu clicado
+        if(menu.style.display === 'block') {
+            menu.style.display = 'none';
+        } else {
+            menu.style.display = 'block';
+        }
+    });
+});
+</script>
+</body>
+</html>
